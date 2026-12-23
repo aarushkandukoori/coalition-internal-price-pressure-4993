@@ -1,0 +1,13 @@
+{
+  "horizon": 20000,
+  "reps": 3,
+  "excess_share_n2_k4": 0.0383,
+  "excess_share_n8_k4": 0.1302,
+  "colleague_set_n8_k4": 0.6385,
+  "mult_n1_k4": 1.257,
+  "mult_n8_k4": 1.1749,
+  "ros_ratio_n8_k4": 0.87,
+  "excess_share_n8_k1": 0.4377,
+  "mult_n8_k1": 1.1553,
+  "figure_backend": "builtin"
+}
